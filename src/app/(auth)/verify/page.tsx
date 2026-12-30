@@ -117,7 +117,7 @@ function VerifyContent() {
             : role === "STUDENT"
             ? "/student/dashboard"
             : "/parent/overview";
-        router.push(dest);
+        window.location.assign(dest);
       }
     } catch {
       setError("Verification failed due to a network error. Please retry.");

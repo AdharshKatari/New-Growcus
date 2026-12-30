@@ -129,7 +129,7 @@ export default function LoginPage() {
             : role === "STUDENT"
             ? "/student/dashboard"
             : "/parent/overview";
-        router.push(dest);
+        window.location.assign(dest);
       }
     } catch {
       setError("Login failed due to a network issue. Please retry.");
@@ -200,7 +200,7 @@ export default function LoginPage() {
             : selectedRole === "STUDENT"
             ? "/student/dashboard"
             : "/parent/overview";
-        router.push(dest);
+        window.location.assign(dest);
       } else {
         setError("Demo login failed.");
         setLoading(false);
